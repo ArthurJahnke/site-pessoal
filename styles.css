@@ -1,0 +1,259 @@
+/* Fonte futurista 
+
+1 font-family: "Orbitron", sans-serif;
+
+2 font-family: "Rajdhani", sans-serif;
+
+3 font-family: "Rowdies", sans-serif;
+
+*/
+body {
+    background-color: #0A0B0B;
+    color: aliceblue;
+    text-align: center;
+    font-family: "Rajdhani", sans-serif;
+    overflow-x: hidden;
+}
+
+.me{
+    font-size: 70px;
+    text-shadow: 0 0 4px #236CFF;
+    color:  #184cb6;
+    margin: 0px;
+}
+
+.meimg{
+    box-shadow: 0 0 15px #236CFF;
+    max-width: 300px;
+    width: 50%;
+    margin-top: 50px;
+}
+
+.eaa{
+    font-size: 25px;
+
+}
+
+
+
+.redes{
+    background: none;
+    border: none;
+    max-width: 100px;
+    cursor: pointer;
+}
+
+.redesimg{
+    max-width: 40px;
+}
+
+.rec{
+        font-size: 30px;
+    border: none;
+    background: none;
+    color:  #184cb6;
+    text-shadow: 0 0 15px #236CFF;
+    text-shadow: 0 0 15px #236CFF;
+    padding-bottom: 20px;
+    cursor: pointer;
+}
+
+
+
+.skill-box{
+
+    width: 350px;
+
+    margin: 25px auto;
+}
+
+.skill-info{
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 8px;
+
+    color: white;
+
+    font-size: 22px;
+}
+
+.progress-bar{
+
+    width: 100%;
+
+    height: 22px;
+
+    border: 2px solid #236CFF;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    box-shadow:
+    0 0 10px #236CFF;
+}
+
+.progress-fill{
+
+    height: 100%;
+
+    border-radius: 30px;
+
+    background: #236CFF;
+
+    box-shadow:
+    0 0 15px #236CFF;
+
+    transition: 0.5s;
+}
+
+/* PORCENTAGENS */
+
+.javascript{
+    width: 25%;
+}
+
+.css{
+    width: 40%;
+}
+
+.html{
+    width: 65%;
+}
+
+.year{
+    font-size: 55px;
+    color: #236CFF;
+    margin: 0;
+    font-family: "Orbitron", sans-serif;
+    text-shadow:
+    0 0 10px #236CFF;
+}
+
+.yearold{
+    font-size: 55px;
+    color: gray;
+    margin: 0;
+    font-family: "Orbitron", sans-serif;
+
+
+
+}
+
+.sub{
+    font-size: 28px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: white;
+    font-family: "Rajdhani", sans-serif;
+}
+
+.testo{
+    font-size: 20px;
+    color: #cfcfcf;
+    line-height: 1.5;
+    margin: 0;
+    font-family: "Rajdhani", sans-serif;
+}
+
+.new{
+    background: #11151a;
+    padding: 25px 30px;
+    border-radius: 12px;
+    border-left: 3px solid #236CFF;
+    width: 300px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 15px #236CFF;
+    transition: 0.3s;
+}
+
+.new:hover{
+
+    transform: translateY(-5px);
+    box-shadow:0 0 25px #236CFF;
+}
+
+.old{
+    background: #11151a;
+    padding: 25px 30px;
+    border-radius: 12px;
+    border-left: 3px solid gray;
+    width: 300px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 15px rgba(0, 191, 255, 0.15);
+    transition: 0.3s;
+}
+
+.old:hover{
+    transform: translateY(-5px);
+    box-shadow:
+    0 0 25px #236CFF;
+}
+
+
+.subti{
+    font-size: 40px;
+    text-shadow: 0 0 20px #236CFF;
+}
+
+.projt{
+    font-size: 25px;
+    text-shadow: 0 0 20px green;
+}
+
+.projp{
+    font-size: 25px;
+    text-shadow: 0 0 20px red;
+}
+
+
+/* FUNDO ESTRELAS */
+
+.stars{
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: -1;
+
+    background:
+    
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#236CFF 1px, transparent 1px),
+    radial-gradient(white 2px, transparent 2px);
+
+    background-size:
+    120px 120px,
+    200px 200px,
+    300px 300px;
+
+    background-position:
+    0 0,
+    40px 60px,
+    130px 270px;
+
+    animation: starsMove 25s linear infinite;
+
+    opacity: 0.6;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes starsMove{
+
+    from{
+        transform: translateY(0px);
+    }
+
+    to{
+        transform: translateY(-200px);
+    }
+}
